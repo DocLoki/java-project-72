@@ -4,9 +4,9 @@ import com.zaxxer.hikari.HikariDataSource;
 
 public abstract class BaseRepository {
 
-    protected final HikariDataSource dataSource;
+  protected final HikariDataSource dataSource;
 
-    protected BaseRepository(HikariDataSource dataSource) {
-        this.dataSource = dataSource;
-    }
+  protected BaseRepository(HikariDataSource dataSource) {
+    this.dataSource = dataSource;
+  }
 }

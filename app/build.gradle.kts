@@ -1,7 +1,8 @@
+
 plugins {
     id("application")
     id("jacoco")
-    id("checkstyle")
+    id("com.diffplug.spotless") version "8.12.0"
 }
 
 group = "hexlet.code"
@@ -52,7 +53,9 @@ application {
     mainClass = "hexlet.code.App"
 }
 
-checkstyle {
-    toolVersion = "10.21.2"
-    configFile = file("config/checkstyle/checkstyle.xml")
+spotless {
+    java {
+        googleJavaFormat("1.36.1")
+        target("src/**/*.java")
+    }
 }

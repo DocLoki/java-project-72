@@ -1,5 +1,6 @@
+
 @import java.util.List
-@import hexlet.code.models.UrlWithLastCheck
+@import hexlet.code.dto.UrlWithLastCheck
 @import java.time.format.DateTimeFormatter
 
 @param List<UrlWithLastCheck> urls
